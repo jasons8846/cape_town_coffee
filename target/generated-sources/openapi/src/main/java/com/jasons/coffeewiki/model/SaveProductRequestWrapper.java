@@ -20,7 +20,7 @@ import jakarta.annotation.Generated;
  * SaveProductRequestWrapper
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T06:37:06.315431500+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T07:25:08.829186200+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
 public class SaveProductRequestWrapper {
 
   private @Nullable ProductDTO data;
