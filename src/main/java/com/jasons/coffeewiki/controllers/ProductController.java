@@ -23,10 +23,7 @@ import software.amazon.awssdk.enhanced.dynamodb.model.Page;
 import software.amazon.awssdk.services.dynamodb.model.AttributeValue;
 
 import java.time.OffsetDateTime;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.stream.Collectors;
 
 @RestController
@@ -91,6 +88,10 @@ public class ProductController implements ProductsApi {
                                     "code",
                                     AttributeValue.builder()
                                             .s(productCursor.code())
+                                            .build(),
+                                    "sequence",
+                                    AttributeValue.builder()
+                                            .n(String.valueOf(productCursor.sequence()))
                                             .build()
                             );
                 } catch (JsonProcessingException e) {
@@ -142,14 +143,16 @@ public class ProductController implements ProductsApi {
                         .stream()
                         .limit(products.size()-1)
                         .collect(Collectors.toList());
-
+                displayProducts.sort(Comparator.comparing(Product::getSequence));
                 response.setProducts(displayProducts);
 
                 Product lastProduct = displayProducts.get(displayProducts.size()-1);
 
                 ProductCursor productCursor = new ProductCursor(
                         lastProduct.getCompanyCode(),
+                        lastProduct.getSequence(),
                         lastProduct.getCode()
+
                 );
                 ObjectMapper objectMapper = new ObjectMapper();
                 try {

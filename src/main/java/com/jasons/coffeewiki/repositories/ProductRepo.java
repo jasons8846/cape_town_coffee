@@ -49,7 +49,7 @@ public class ProductRepo implements ProductRepository{
                     .build();
 
             return productTable
-                    .index("companyCode-index")
+                    .index("Search-Index")
                     .query(request)
                     .stream()
                     .findFirst()
@@ -62,7 +62,7 @@ public class ProductRepo implements ProductRepository{
                     .build();
 
             return productTable
-                    .index("companyCode-index")
+                    .index("Search-Index")
                     .query(request)
                     .stream()
                     .findFirst()

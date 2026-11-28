@@ -19,7 +19,7 @@ import jakarta.annotation.Generated;
  * ProductVariant
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-10-04T07:49:29.183975400+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T06:37:06.315431500+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
 public class ProductVariant {
 
   private @Nullable String description;

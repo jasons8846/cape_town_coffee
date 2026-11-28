@@ -1,10 +1,7 @@
 package com.jasons.coffeewiki.entities.dynamodb;
 
 import jakarta.validation.Valid;
-import software.amazon.awssdk.enhanced.dynamodb.mapper.annotations.DynamoDbAttribute;
-import software.amazon.awssdk.enhanced.dynamodb.mapper.annotations.DynamoDbBean;
-import software.amazon.awssdk.enhanced.dynamodb.mapper.annotations.DynamoDbPartitionKey;
-import software.amazon.awssdk.enhanced.dynamodb.mapper.annotations.DynamoDbSecondaryPartitionKey;
+import software.amazon.awssdk.enhanced.dynamodb.mapper.annotations.*;
 
 import java.math.BigDecimal;
 import java.time.Instant;
@@ -40,7 +37,7 @@ public class ProductDynamo {
         this.code = code;
     }
 
-    @DynamoDbSecondaryPartitionKey(indexNames = "companyCode-index")
+    @DynamoDbSecondaryPartitionKey(indexNames = "Search-Index")
     @DynamoDbAttribute("companyCode")
     public String getCompanyCode() {
         return companyCode;
@@ -98,6 +95,7 @@ public class ProductDynamo {
         this.active = active;
     }
 
+    @DynamoDbSecondarySortKey(indexNames = "Search-Index")
     public Integer getSequence() {
         return sequence;
     }

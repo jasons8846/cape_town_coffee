@@ -90,6 +90,7 @@ public class CognitoServiceImpl implements CognitoService {
         authParams.put("USERNAME", username);
         authParams.put("PASSWORD", password);
 
+
         InitiateAuthRequest initiateAuthRequest = InitiateAuthRequest.builder()
                 .clientId(clientId)
                 .authFlow("USER_PASSWORD_AUTH")
@@ -102,7 +103,7 @@ public class CognitoServiceImpl implements CognitoService {
             }catch (CognitoIdentityProviderException e){
 
                 String message = e.awsErrorDetails() != null ? e.awsErrorDetails().errorMessage() : "Unable to authenticate user";
-                throw new AuthenticationException( "Login failed: " + message);
+                throw new AuthenticationException( message);
 
             }
 
