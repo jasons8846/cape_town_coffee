@@ -22,4 +22,6 @@ public interface ProductRepository {
     public Page<ProductDynamo> getProductsByCompanyCode(@Param("cpyCode") String companyCode, @Param("cursor") Map<String, AttributeValue> cursor, @Param("pageSize") Integer pageSize);
     public ProductDynamo getProductByCode(String code);
     public ProductDynamo save(ProductDynamo productDynamo);
+    public List<ProductDynamo> searchProductsByName(String searchTerm);
+
 }

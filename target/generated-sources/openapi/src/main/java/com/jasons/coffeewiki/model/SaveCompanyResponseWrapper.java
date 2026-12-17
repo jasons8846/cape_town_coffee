@@ -23,7 +23,7 @@ import jakarta.annotation.Generated;
  * SaveCompanyResponseWrapper
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T07:25:08.829186200+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-17T17:58:11.550713100+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
 public class SaveCompanyResponseWrapper {
 
   private @Nullable SaveCompanyResponse data;

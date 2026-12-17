@@ -183,6 +183,10 @@ public class ProductServiceImpl implements ProductService {
         return "Product deleted";
     }
 
+    @Override
+    public List<ProductDynamo> searchProductByName(String searchTerm) {
+        return productRepository.searchProductsByName(searchTerm);
+    }
 
 
     private boolean ValidateCompanyCode(String companyCode){

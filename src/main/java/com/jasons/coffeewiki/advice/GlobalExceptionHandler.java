@@ -3,6 +3,7 @@ package com.jasons.coffeewiki.advice;
 import com.jasons.coffeewiki.exceptions.*;
 import com.jasons.coffeewiki.model.ErrorResponse;
 import com.jasons.coffeewiki.model.ErrorResponseWrapper;
+import org.hibernate.exception.ConstraintViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -139,6 +140,23 @@ public class GlobalExceptionHandler {
         wrapper.setError(response);
 
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
+                .body(wrapper);
+    }
+
+
+    @ExceptionHandler(ConstraintViolationException.class)
+    public ResponseEntity<ErrorResponseWrapper> fieldRequired(ConstraintViolationException ex){
+        ErrorResponseWrapper wrapper = new ErrorResponseWrapper();
+        ErrorResponse response = new ErrorResponse();
+
+        response.setMessage("Invalid request");
+
+        response.setDetails(ex.getMessage());
+
+        wrapper.setData(null);
+        wrapper.setError(response);
+
+        return ResponseEntity.status(HttpStatus.BAD_REQUEST)
                 .body(wrapper);
     }
 

@@ -91,5 +91,18 @@ public class ProductRepo implements ProductRepository{
         return productDynamo;
     }
 
+    @Override
+    public List<ProductDynamo> searchProductsByName(String searchTerm) {
+
+        return productTable.scan()
+                .items()
+                .stream()
+                .filter(productDynamo ->
+                        productDynamo.getName() != null &&  productDynamo.getActive() == true &&
+                        productDynamo.getName().toLowerCase()
+                                .contains(searchTerm.toLowerCase()))
+                .toList();
+    }
+
 
 }

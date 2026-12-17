@@ -6,6 +6,7 @@ com\jasons\coffeewiki\exceptions\FieldRequiredException.class
 com\jasons\coffeewiki\model\RegisterResponse.class
 com\jasons\coffeewiki\model\RegisterConfirmationRequest.class
 com\jasons\coffeewiki\model\RegisterRequestWrapper.class
+com\jasons\coffeewiki\controllers\SearchController.class
 com\jasons\coffeewiki\utils\JwtAuthFilter.class
 com\jasons\coffeewiki\services\Impl\CognitoServiceImpl.class
 com\jasons\coffeewiki\model\RegisterResponseWrapper.class
@@ -45,6 +46,7 @@ com\jasons\coffeewiki\utils\JwtUtil.class
 com\jasons\coffeewiki\model\ProductSize.class
 com\jasons\coffeewiki\model\DeleteProductResponseWrapper.class
 com\jasons\coffeewiki\model\UpdateProductRequestWrapper.class
+com\jasons\coffeewiki\model\SearchProductsResponseWrapper.class
 com\jasons\coffeewiki\model\GetAllCompaniesResponseWrapper.class
 com\jasons\coffeewiki\model\SaveProductResponse.class
 com\jasons\coffeewiki\model\Company.class
@@ -56,6 +58,7 @@ com\jasons\coffeewiki\exceptions\AuthenticationException.class
 com\jasons\coffeewiki\model\UpdateProductResponseWrapper.class
 com\jasons\coffeewiki\model\AuthLoginResponseWrapper.class
 com\jasons\coffeewiki\model\AuthLoginRequestWrapper.class
+com\jasons\coffeewiki\model\SearchProductsResponse.class
 com\jasons\coffeewiki\services\CognitoService.class
 com\jasons\coffeewiki\services\Impl\CompanyServiceImpl.class
 com\jasons\coffeewiki\model\ResetPasswordConfirmationRequestWrapper.class
@@ -89,6 +92,7 @@ com\jasons\coffeewiki\model\AuthRequest.class
 com\jasons\coffeewiki\repositories\ProductRepository.class
 com\jasons\coffeewiki\model\ResetPasswordResponseWrapper.class
 com\jasons\coffeewiki\model\ResetPasswordConfirmationRequest.class
+com\jasons\coffeewiki\api\SearchApi.class
 com\jasons\coffeewiki\CoffeewikiApplication.class
 com\jasons\coffeewiki\services\CompanyService.class
 com\jasons\coffeewiki\model\SaveCompanyRequestWrapper.class

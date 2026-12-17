@@ -17,6 +17,7 @@ public interface ProductService {
     public String saveProduct(ProductDTO product);
     public String updateProduct(String code, ProductUpdate product);
     public String deleteProduct(String code);
+    public List<ProductDynamo> searchProductByName(String searchTerm);
 //    public String saveProductTest(ProductDynamo product);
 
 }

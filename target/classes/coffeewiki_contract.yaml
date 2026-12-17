@@ -13,6 +13,7 @@ tags:
   - name: Authentication
   - name: Company
   - name: Products
+  - name: Search
 
 paths:
   /v1/auth/login:
@@ -637,6 +638,49 @@ paths:
               schema:
                 $ref: "#/components/schemas/ErrorResponseWrapper"
 
+  /v1/search/products/{searchTerm}:
+    get:
+      tags:
+        - Search
+      summary: Search products
+      description: Search products by term
+      operationId: searchProducts
+      parameters:
+        - in: path
+          name: searchTerm
+          schema:
+            type: string
+            minLength: 3
+            maxLength: 30
+          required: true
+          description: the search term
+        - in: header
+          name: X-Correlation-Id
+          schema:
+            $ref: '#/components/schemas/UUIDv7'
+          required: true
+          description: Identifier to track API requests
+
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SearchProductsResponseWrapper"
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponseWrapper"
+        '500':
+          description: Server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponseWrapper"
+
 components:
   securitySchemes:
     bearerAuth:
@@ -1070,6 +1114,24 @@ components:
           type: string
           description: indicates if user password was Successfully reset
           example: "User password reset"
+
+    SearchProductsResponseWrapper:
+      type: object
+      properties:
+        data:
+          $ref: "#/components/schemas/SearchProductsResponse"
+        error:
+          type: object
+          nullable: true
+          example: null
+
+    SearchProductsResponse:
+      type: object
+      properties:
+        products:
+          type: array
+          items:
+            $ref: "#/components/schemas/Product"
 
     Company:
       type: object
