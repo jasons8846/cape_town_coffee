@@ -1,0 +1,26 @@
+﻿version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      java: corretto21
+
+  pre_build:
+    commands:
+      - echo "Starting Maven Build"
+      - java -version
+
+  build:
+    commands:
+      - echo "Building application..."
+      - ./mvnw clean package -DskipTests=false
+      - echo "Maven build complete"
+
+  post_build:
+    commands:
+      - echo "Preparing lambda deployment"
+      - cp target/coffeewiki-0.0.1-SNAPSHOT-lambda-package.zip deployment.zip
+
+artifacts:
+  files:
+    - deployment.zip
