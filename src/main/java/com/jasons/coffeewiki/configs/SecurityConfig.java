@@ -26,11 +26,12 @@ public class SecurityConfig {
                .cors(cors -> cors.configurationSource(corsConfigurationSource()))
                .csrf(csrf -> csrf.disable())
                .authorizeHttpRequests(auth -> auth
-                       .requestMatchers(HttpMethod.POST, "/v1/auth/login").permitAll()
-                       .requestMatchers(HttpMethod.GET, "/v1/**").permitAll()
-                       .requestMatchers(HttpMethod.PUT, "/v1/**").hasAuthority("admins")
-                       .requestMatchers(HttpMethod.PATCH, "/v1/**").hasAuthority("admins")
-                       .requestMatchers(HttpMethod.DELETE, "/v1/**").hasAuthority("admins")
+                       .anyRequest().permitAll()
+//                       .requestMatchers(HttpMethod.POST, "/v1/auth/login").permitAll()
+//                       .requestMatchers(HttpMethod.GET, "/v1/**").permitAll()
+//                       .requestMatchers(HttpMethod.PUT, "/v1/**").hasAuthority("admins")
+//                       .requestMatchers(HttpMethod.PATCH, "/v1/**").hasAuthority("admins")
+//                       .requestMatchers(HttpMethod.DELETE, "/v1/**").hasAuthority("admins")
 
                )
                 .oauth2ResourceServer(oauth2 -> oauth2

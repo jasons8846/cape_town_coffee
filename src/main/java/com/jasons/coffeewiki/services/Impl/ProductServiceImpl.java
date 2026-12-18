@@ -163,6 +163,7 @@ public class ProductServiceImpl implements ProductService {
         entity.setProductSize(productSize);
         entity.setCurrency(product.getCurrency());
         entity.setSequence(product.getSequence());
+        entity.setUpdateDate(Instant.now());
 
         productRepository.save(entity);
 
