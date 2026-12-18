@@ -20,7 +20,7 @@ import jakarta.annotation.Generated;
  * UpdateProductRequestWrapper
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-17T17:58:11.550713100+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-17T19:54:06.731944100+02:00[Africa/Johannesburg]", comments = "Generator version: 7.25.0")
 public class UpdateProductRequestWrapper {
 
   private @Nullable ProductUpdate data;
