@@ -4,31 +4,23 @@ phases:
   install:
     runtime-versions:
       java: corretto21
-    commands:
-      - chmod +x mvnw
-      - mkdir -p /tmp/maven-repository
 
   pre_build:
     commands:
-      - echo "Running tests..."
-      - ./mvnw -Dmaven.repo.local=/tmp/maven-repository test
+      - echo "Starting Maven Build"
+      - java -version
 
   build:
     commands:
       - echo "Building application..."
-      - ./mvnw -Dmaven.repo.local=/tmp/maven-repository clean package -DskipTests
+      - ./mvnw clean package -DskipTests=false
+      - echo "Maven build complete"
 
   post_build:
     commands:
-      - echo "Creating deployment artifact..."
-      - mkdir -p deployment
-      - cp appspec.yml deployment/
-      - cp target/*-lambda-package.zip deployment/
-
-      - echo "=== Deployment directory ==="
-      - ls -la deployment
+      - echo "Preparing lambda deployment"
+      - cp target/coffeewiki-0.0.1-SNAPSHOT-lambda-package.zip deployment.zip
 
 artifacts:
-  base-directory: deployment
   files:
-    - '**/*'
+    - deployment.zip
