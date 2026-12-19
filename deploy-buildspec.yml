@@ -6,13 +6,13 @@ phases:
     commands:
       - echo Uploading Lambda package to S3
 
-      - aws s3 cp deployment.zip s3://capetowncoffee-dev/deployment.zip
+      - aws s3 cp deployment.zip s3://capetowncoffee/deployment.zip
 
       - echo Updating Lambda function
 
       - aws lambda update-function-code
-        --function-name capetowncoffee_dev
-        --s3-bucket capetowncoffee-dev
+        --function-name capetowncoffee
+        --s3-bucket capetowncoffee
         --s3-key deployment.zip
 
       - echo Lambda deployment completed
