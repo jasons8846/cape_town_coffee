@@ -11,7 +11,10 @@ C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coff
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\controllers\CompanyController.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\controllers\MigrationController.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\controllers\ProductController.java
+<<<<<<< HEAD
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\controllers\SearchController.java
+=======
+>>>>>>> dev
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\controllers\TestDataController.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\entities\CompanyEntity.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\src\main\java\com\jasons\coffeewiki\entities\Consumer.java
@@ -47,7 +50,10 @@ C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\open
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\api\AuthenticationApi.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\api\CompanyApi.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\api\ProductsApi.java
+<<<<<<< HEAD
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\api\SearchApi.java
+=======
+>>>>>>> dev
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\AuthLoginRequestWrapper.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\AuthLoginResponseWrapper.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\AuthRequest.java
@@ -95,8 +101,11 @@ C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\open
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\SaveProductRequestWrapper.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\SaveProductResponse.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\SaveProductResponseWrapper.java
+<<<<<<< HEAD
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\SearchProductsResponse.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\SearchProductsResponseWrapper.java
+=======
+>>>>>>> dev
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\UpdateCompanyRequestWrapper.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\UpdateCompanyResponse.java
 C:\Users\OWNER\Documents\Projects\cape_town_coffee\target\generated-sources\openapi\src\main\java\com\jasons\coffeewiki\model\UpdateCompanyResponseWrapper.java
